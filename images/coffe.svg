@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" width="200" height="240" fill="none" role="img" aria-label="Logo Copo de Café com Raio">
+  <defs>
+    
+    <linearGradient id="mainGrad" x1="30" y1="30" x2="170" y2="215" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" />
+      <stop offset="35%" stop-color="#4F7DF3" />
+      <stop offset="68%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#EC38BC" />
+    </linearGradient>
+
+    
+    <linearGradient id="sleeveGrad" x1="42" y1="100" x2="158" y2="175" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#19C5F4" />
+      <stop offset="45%" stop-color="#6C63FF" />
+      <stop offset="85%" stop-color="#B946EF" />
+      <stop offset="100%" stop-color="#EE37B3" />
+    </linearGradient>
+
+    
+    <linearGradient id="steamGrad" x1="94" y1="14" x2="108" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" />
+      <stop offset="55%" stop-color="#5B7CFA" />
+      <stop offset="100%" stop-color="#9B4DE8" />
+    </linearGradient>
+
+    
+    <linearGradient id="boltGrad" x1="112" y1="92" x2="86" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9" />
+      <stop offset="40%" stop-color="#6366F1" />
+      <stop offset="75%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#EC38BC" />
+    </linearGradient>
+
+    
+    <mask id="sleeveCutout">
+      <rect x="0" y="0" width="200" height="240" fill="white" />
+      <path d="M118 89 L64 150 L96 150 L80 206 L136 135 L103 135 Z" fill="black" stroke="black" stroke-width="11" stroke-linejoin="round" />
+    </mask>
+  </defs>
+
+  
+  <path d="M104 14
+           C94 21, 90 29, 96 39
+           C101 47, 102 53, 98 61
+           C107 55, 112 45, 106 35
+           C101 27, 101 21, 104 14 Z" fill="url(#steamGrad)" />
+
+  
+  <path d="M124 53 H132 L138 69 H127 Z" fill="#64748B" fill-opacity="0.18" />
+  <path d="M132 82 H146 L142 103 H130 Z" fill="#64748B" fill-opacity="0.18" />
+  <path d="M126 168 H137 L131 215 H119 Z" fill="#64748B" fill-opacity="0.18" />
+
+  
+  <path d="M88 53 H68 C64.5 53 62 55.2 61 58.5 L57 69" stroke="url(#mainGrad)" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M114 53 H132 C135.5 53 138 55.2 139 58.5 L143 69" stroke="url(#mainGrad)" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round" />
+
+  
+  <path d="M51 69 H149 C153 69 156 72 156 76 V82 H44 V76 C44 72 47 69 51 69 Z" stroke="url(#mainGrad)" stroke-width="7.5" stroke-linejoin="round" />
+
+  
+  <path d="M51 82 L66 208 C66.8 214.5 72.2 219 78.8 219 H121.2 C127.8 219 133.2 214.5 134 208 L149 82" stroke="url(#mainGrad)" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round" />
+
+  
+  <path d="M48 103 H152 L144 168 H56 Z" fill="url(#sleeveGrad)" mask="url(#sleeveCutout)" />
+
+  
+  <path d="M115 95 L70 148 H98 L85 198 L131 138 H102 Z" fill="url(#boltGrad)" stroke="url(#mainGrad)" stroke-width="2" stroke-linejoin="round" />
+  
+  <path d="M115 95 L70 148 H84 L106 116 Z" fill="#FFFFFF" fill-opacity="0.32" />
+</svg>
