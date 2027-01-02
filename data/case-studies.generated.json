@@ -1,0 +1,864 @@
+{
+  "schemaVersion": 1,
+  "studies": [
+    {
+      "source": {
+        "repositoryId": 1515512192,
+        "fullName": "luciana-pereira/estudio-bela-demo",
+        "htmlUrl": "https://github.com/luciana-pereira/estudio-bela-demo",
+        "defaultBranch": "master",
+        "path": "portfolio.json",
+        "blobSha": "74bd520ac5fe101eb0da5454470de66294771451",
+        "portfolioSchemaVersion": 1
+      },
+      "study": {
+        "id": "estudio-bela",
+        "slug": "estudio-bela",
+        "title": {
+          "pt": "Estúdio Bela",
+          "en": "Estúdio Bela"
+        },
+        "subtitle": {
+          "pt": "Plataforma web que desenvolvi para estúdios de beleza, com site público, login com controle de acesso por perfil e áreas de gestão. Frontend React e API FastAPI com PostgreSQL.",
+          "en": "Web platform I built for beauty studios, with a public website, login with role-based access control and management areas. React frontend and FastAPI API with PostgreSQL."
+        },
+        "category": "AppliedProject",
+        "badgeLabel": {
+          "pt": "Projeto aplicado",
+          "en": "Applied project"
+        },
+        "status": "InDevelopment",
+        "originType": "Personal",
+        "technologies": [
+          "React 18",
+          "TypeScript",
+          "Material UI",
+          "React Hook Form",
+          "React Router",
+          "FastAPI",
+          "SQLAlchemy",
+          "Alembic",
+          "Pydantic",
+          "PostgreSQL",
+          "JWT",
+          "bcrypt",
+          "Pytest",
+          "Jest",
+          "Testing Library",
+          "Docker",
+          "Vercel"
+        ],
+        "highlightNote": {
+          "pt": "Apliquei a identidade visual Bela Signature a todas as telas, com tema único e tokens compartilhados. A página inicial não tem violações do axe-core de 360 a 1440 px.",
+          "en": "I applied the Bela Signature visual identity to every screen, with a single theme and shared tokens. The home page has no axe-core violations from 360 to 1440 px."
+        },
+        "context": {
+          "pt": "Desenvolvi o Estúdio Bela para reunir, numa plataforma web, a presença digital de um estúdio de beleza e a gestão do relacionamento com clientes: um site público que apresenta os serviços, cadastro e login de clientes e áreas autenticadas para clientes, profissionais e administração.\nCadastro, login, sessão, recuperação de senha, clientes e catálogo de serviços funcionam de ponta a ponta, com a API FastAPI e validação na tela e no servidor. Controlo o acesso por perfil (administrador, profissional e cliente) na API e nas rotas do frontend. As telas de agendamento, agenda dos profissionais, cadastro de profissionais, estoque, avisos, relatório financeiro e início do cliente usam dados de demonstração e informam isso na própria tela.\nNa API, a autorização é conferida no servidor a cada requisição, o logout revoga o token e configurações ausentes ou inseguras impedem a inicialização. No frontend, uma camada de serviços concentra o cliente HTTP e a sessão, e a identidade Bela Signature vale para todas as telas.",
+          "en": "I built Estúdio Bela to bring a beauty studio's digital presence and client relationship management into a single web platform: a public website that presents the services, client sign-up and login, and authenticated areas for clients, professionals and administrators.\nSign-up, login, the session, password recovery, clients and the service catalog work end to end, with the FastAPI backend and validation both on screen and on the server. I control access by role (administrator, professional and client) in the API and in the frontend routes. The booking, professional schedule, professional registration, stock, notices, financial report and client home screens use demo data and say so on screen.\nIn the API, authorization is checked on the server on every request, logout revokes the token and missing or unsafe configuration prevents startup. In the frontend, a service layer holds the HTTP client and the session, and the Bela Signature identity applies to every screen."
+        },
+        "functionalRequirements": [
+          {
+            "pt": "Site público com início, serviços, time, institucional e contato (conteúdo estático). Implementado.",
+            "en": "Public website with home, services, team, about and contact sections (static content). Implemented."
+          },
+          {
+            "pt": "Cadastro com nome, e-mail e senha (mesma política de senha na tela e na API), login por e-mail e senha com token JWT e logout com revogação do token. Implementado e integrado.",
+            "en": "Sign-up with name, email and password (same password policy on screen and in the API), email and password login with a JWT and logout that revokes the token. Implemented and integrated."
+          },
+          {
+            "pt": "Recuperação de senha por link com token de uso único válido por 30 minutos, que encerra as sessões anteriores. Implementado na API e nas telas; a entrega do e-mail depende de um servidor SMTP configurado.",
+            "en": "Password recovery through a link with a single-use token valid for 30 minutes, which ends previous sessions. Implemented in the API and on screen; email delivery depends on a configured SMTP server."
+          },
+          {
+            "pt": "Controle de acesso por perfil (administrador, profissional e cliente) na API e nas rotas do frontend, com o menu lateral de acordo com o perfil confirmado pelo servidor. Implementado.",
+            "en": "Role-based access control (administrator, professional and client) in the API and in the frontend routes, with the side menu following the role confirmed by the server. Implemented."
+          },
+          {
+            "pt": "Cadastro e listagem de clientes por administrador e profissional, com CPF e telefone mascarados nas respostas, e catálogo de serviços (preço e duração) visível a todos os perfis, com cadastro só pelo administrador. Implementado e integrado.",
+            "en": "Client registration and listing by administrators and professionals, with tax ID and phone masked in responses, and a service catalog (price and duration) visible to every role, with registration by administrators only. Implemented and integrated."
+          },
+          {
+            "pt": "Agendamento, agenda dos profissionais, cadastro de profissionais, estoque, avisos, início do cliente e relatório financeiro com exportação em CSV e PDF. Telas com dados de demonstração identificados, sem API. Parcialmente implementado.",
+            "en": "Booking, professional schedule, professional registration, stock, notices, client home and a financial report with CSV and PDF export. Screens use labeled demo data and have no API. Partially implemented."
+          },
+          {
+            "pt": "Menu de acessibilidade com aumento e redução do texto, escala de cinza, alto contraste, contraste negativo, links sublinhados e fonte OpenDyslexic. Implementado no frontend.",
+            "en": "Accessibility menu with larger and smaller text, grayscale, high contrast, negative contrast, underlined links and the OpenDyslexic font. Implemented in the frontend."
+          },
+          {
+            "pt": "Agendamentos na API. Não implementado: só o modelo de dados existe.",
+            "en": "Appointments in the API. Not implemented: only the data model exists."
+          }
+        ],
+        "nonFunctionalRequirements": [
+          {
+            "pt": "Acessibilidade: referência WCAG 2.2 AA. Página inicial sem violações do axe-core (regras WCAG 2.x A/AA) de 360 a 1440 px; contraste dos pares de cores calculado; link para pular ao conteúdo, foco visível e idioma da página definidos. Testes manuais com teclado, leitor de tela e zoom não foram realizados.",
+            "en": "Accessibility: WCAG 2.2 AA reference. Home page with no axe-core violations (WCAG 2.x A/AA rules) from 360 to 1440 px; contrast of the color pairs calculated; skip link, visible focus and page language set. Manual tests with keyboard, screen reader and zoom have not been performed."
+          },
+          {
+            "pt": "Responsividade: layout com larguras de referência de 360, 390, 768, 1024 e 1440 px; página inicial sem rolagem horizontal nessas larguras. Sem testes em dispositivos reais.",
+            "en": "Responsiveness: layout with reference widths of 360, 390, 768, 1024 and 1440 px; home page without horizontal scrolling at those widths. No testing on real devices."
+          },
+          {
+            "pt": "Segurança: senhas com bcrypt, JWT HS256 com revogação, autorização conferida no servidor, CORS com origens explícitas e configuração ausente ou insegura impedindo a inicialização da API.",
+            "en": "Security: bcrypt password hashing, HS256 JWT with revocation, authorization checked on the server, CORS with explicit origins and missing or unsafe configuration preventing the API from starting."
+          },
+          {
+            "pt": "Privacidade: CPF e telefone mascarados nas respostas, erros de validação sem repetir os dados enviados e token de sessão guardado só no sessionStorage. O cadastro não apresenta termos de uso nem política de privacidade.",
+            "en": "Privacy: tax ID and phone masked in responses, validation errors that do not echo submitted data and the session token kept only in sessionStorage. Sign-up does not present terms of use or a privacy policy."
+          }
+        ],
+        "architecture": {
+          "summary": {
+            "pt": "Organizei a aplicação em duas partes no mesmo repositório. O frontend é uma SPA React 18 com TypeScript, criada com Create React App, com Material UI, React Router e React Hook Form, e um tema próprio baseado nos tokens Bela Signature. Uma camada de serviços concentra o cliente HTTP (endereço da API em REACT_APP_API_URL, JWT só no cabeçalho Authorization), os contratos de autenticação e de catálogo e a sessão, que guarda só o token no sessionStorage e lê o perfil em /users/me. O backend é uma API REST FastAPI com SQLAlchemy, Pydantic e migrações Alembic, organizada em rotas (/auth, /users, /clients, /salon-services), serviços, modelos e schemas, com autorização por perfil e revogação de tokens. O banco é PostgreSQL. As duas partes têm configuração de implantação na Vercel.",
+            "en": "I organized the application into two parts in a single repository. The frontend is a React 18 SPA with TypeScript, built with Create React App, using Material UI, React Router and React Hook Form, with its own theme based on the Bela Signature tokens. A service layer holds the HTTP client (API address in REACT_APP_API_URL, JWT only in the Authorization header), the authentication and catalog contracts and the session, which keeps only the token in sessionStorage and reads the role from /users/me. The backend is a FastAPI REST API with SQLAlchemy, Pydantic and Alembic migrations, organized into routes (/auth, /users, /clients, /salon-services), services, models and schemas, with role-based authorization and token revocation. The database is PostgreSQL. Both parts have Vercel deployment configuration."
+          },
+          "diagramDescription": {
+            "pt": "Três blocos ligados da esquerda para a direita. O frontend SPA React (páginas públicas; área logada com AppShell, menu por perfil e RequireAuth em cada rota; camada de serviços com cliente HTTP único, authApi, catalogApi e erros tipados; sessão com só o token no sessionStorage e perfil lido em /users/me; identidade Bela Signature) troca JSON por HTTP com a API FastAPI, enviando o JWT no cabeçalho Authorization. A API (rotas /auth, /users, /clients e /salon-services; senha com bcrypt, JWT HS256 de 30 minutos, revogação no logout e versão de sessão; autorização pelo perfil lido do banco; validação e mascaramento de CPF e telefone; configuração validada ao iniciar e SMTP opcional na recuperação de senha) acessa o PostgreSQL pelo SQLAlchemy. O bloco do banco lista as oito tabelas, o esquema criado por create_all e por migrações Alembic, e as regras de integridade. Abaixo, uma faixa mostra a requisição autenticada em seis passos: login, emissão do token, sessão no navegador, chamada com Bearer, validação do token e autorização pelo perfil.",
+            "en": "Three blocks connected from left to right. The React SPA frontend (public pages; logged-in area with AppShell, a role-based menu and RequireAuth on every route; service layer with a single HTTP client, authApi, catalogApi and typed errors; session with only the token in sessionStorage and the role read from /users/me; Bela Signature identity) exchanges JSON over HTTP with the FastAPI API, sending the JWT in the Authorization header. The API (/auth, /users, /clients and /salon-services routes; bcrypt passwords, 30-minute HS256 JWT, revocation on logout and session version; authorization by the role read from the database; validation and masking of tax ID and phone; configuration validated at startup and optional SMTP for password recovery) reaches PostgreSQL through SQLAlchemy. The database block lists the eight tables, the schema created by create_all and Alembic migrations, and the integrity rules. Below, a band shows the authenticated request in six steps: login, token issuance, browser session, Bearer call, token validation and role-based authorization."
+          }
+        },
+        "adrs": [
+          {
+            "id": "ADR-001",
+            "title": {
+              "pt": "SPA React separada de uma API FastAPI",
+              "en": "React SPA separated from a FastAPI API"
+            },
+            "status": "Accepted",
+            "decision": {
+              "pt": "Mantenho frontend e backend como aplicações independentes no mesmo repositório (frontend/ e backend/), integradas por HTTP e JSON.",
+              "en": "I keep the frontend and backend as independent applications in the same repository (frontend/ and backend/), integrated over HTTP and JSON."
+            },
+            "evidence": [
+              {
+                "pt": "vercel.json em cada parte.",
+                "en": "A vercel.json in each part."
+              }
+            ]
+          },
+          {
+            "id": "ADR-002",
+            "title": {
+              "pt": "Identidade visual Bela Signature",
+              "en": "Bela Signature visual identity"
+            },
+            "status": "Accepted",
+            "context": {
+              "pt": "A interface precisa de uma identidade única em todas as telas, com contraste suficiente em todos os pares de texto e fundo.",
+              "en": "The interface needs a single identity across every screen, with enough contrast in every text and background pair."
+            },
+            "decision": {
+              "pt": "Adotei a identidade Bela Signature: azul cobalto #2857EC para ação e navegação, laranja coral #FF6647 para destaque, neutro quente #F3EFE6, grafite #1C1E25 e branco, com Montserrat nos títulos e Inter no texto. Os tokens ficam em tokens.ts, que alimenta o tema do Material UI, e os mesmos valores existem como variáveis CSS em global.css. A identidade vale para todas as telas.",
+              "en": "I adopted the Bela Signature identity: cobalt blue #2857EC for actions and navigation, coral orange #FF6647 for highlights, warm neutral #F3EFE6, graphite #1C1E25 and white, with Montserrat for headings and Inter for text. The tokens live in tokens.ts, which feeds the Material UI theme, and the same values exist as CSS variables in global.css. The identity applies to every screen."
+            },
+            "consequences": [
+              {
+                "pt": "Branco sobre coral tem contraste 2,9:1 e não deve ser usado em texto; uso grafite sobre coral (5,74:1).",
+                "en": "White on coral has a 2.9:1 contrast and must not be used for text; I use graphite on coral (5.74:1)."
+              },
+              {
+                "pt": "Uma mudança de cor ou espaçamento precisa ser feita em tokens.ts e nas variáveis correspondentes de global.css.",
+                "en": "A color or spacing change has to be made in tokens.ts and in the matching variables of global.css."
+              }
+            ]
+          },
+          {
+            "id": "ADR-003",
+            "title": {
+              "pt": "Sessão com token no sessionStorage e perfil confirmado pelo servidor",
+              "en": "Session with the token in sessionStorage and the role confirmed by the server"
+            },
+            "status": "Accepted",
+            "context": {
+              "pt": "Dados de perfil guardados no navegador podem ser alterados por quem usa a página, e a interface não deve confiar neles para decidir o que mostrar.",
+              "en": "Role data stored in the browser can be changed by whoever uses the page, and the interface should not rely on it to decide what to show."
+            },
+            "decision": {
+              "pt": "Guardo só o JWT, no sessionStorage, envio-o só no cabeçalho Authorization e busco o perfil em /users/me a cada carga de página. Um 401 em qualquer chamada autenticada encerra a sessão local.",
+              "en": "I keep only the JWT, in sessionStorage, send it only in the Authorization header and fetch the role from /users/me on every page load. A 401 on any authenticated call ends the local session."
+            },
+            "consequences": [
+              {
+                "pt": "A sessão termina ao fechar a aba e o menu segue o perfil verificado pelo servidor. Cada carga de página faz uma chamada a mais à API.",
+                "en": "The session ends when the tab is closed and the menu follows the role verified by the server. Every page load makes one more API call."
+              }
+            ]
+          },
+          {
+            "id": "ADR-004",
+            "title": {
+              "pt": "Revogação de JWT no servidor",
+              "en": "Server-side JWT revocation"
+            },
+            "status": "Accepted",
+            "context": {
+              "pt": "Um JWT continua válido até expirar, mesmo depois do logout ou da troca de senha.",
+              "en": "A JWT stays valid until it expires, even after logout or a password change."
+            },
+            "decision": {
+              "pt": "Registro os tokens revogados no logout e mantenho uma versão de sessão por usuário, incrementada na troca e na redefinição de senha para encerrar as sessões anteriores.",
+              "en": "I record revoked tokens on logout and keep a session version per user, incremented on password change and reset to end previous sessions."
+            },
+            "consequences": [
+              {
+                "pt": "Cada requisição autenticada consulta o banco para conferir a revogação e a versão de sessão. As duas tabelas têm migração Alembic própria.",
+                "en": "Every authenticated request queries the database to check revocation and the session version. Both tables have their own Alembic migration."
+              }
+            ]
+          }
+        ],
+        "quality": {
+          "tests": {
+            "pt": "O backend tem uma suíte Pytest de segurança e contratos que usa a aplicação real com SQLite temporário: autorização, recuperação de senha, JWT, revogação, CORS, clientes, serviços e validação. Os testes de backend/tests usam um PostgreSQL de teste. O frontend tem 504 testes Jest com Testing Library em 22 suítes: serviços, sessão, rotas, telas integradas e a montagem do App. O build de produção passa.",
+            "en": "The backend has a Pytest security and contract suite that uses the real application with a temporary SQLite database: authorization, password recovery, JWT, revocation, CORS, clients, services and validation. The tests in backend/tests use a test PostgreSQL database. The frontend has 504 Jest tests with Testing Library in 22 suites: services, session, routes, integrated screens and App mounting. The production build passes."
+          },
+          "security": {
+            "pt": "A API usa hash bcrypt, JWT HS256 com revogação, autorização por perfil no servidor, CORS com origens explícitas, resposta igual exista ou não a conta na recuperação de senha e validação da configuração na inicialização. O limite de pedidos de recuperação de senha é por conta, não por endereço IP.",
+            "en": "The API uses bcrypt hashing, HS256 JWT with revocation, server-side role-based authorization, CORS with explicit origins, the same password-recovery response whether or not the account exists and configuration validation at startup. The password-recovery request limit is per account, not per IP address."
+          },
+          "observability": {
+            "pt": "Não há logs estruturados, métricas nem monitoramento. A API registra falhas só com o tipo da exceção, sem tokens, senhas nem e-mails.",
+            "en": "There is no structured logging, metrics or monitoring. The API logs failures with the exception type only, without tokens, passwords or email addresses."
+          },
+          "delivery": {
+            "pt": "O backend tem Dockerfile e docker-compose para desenvolvimento, cada parte tem um vercel.json e o build do frontend exige REACT_APP_API_URL. Um script Node.js sem dependências (scripts/dev.mjs) inicia a API e o frontend juntos e só aceita um banco local escolhido explicitamente. O workflow de CI do GitHub Actions não corresponde à estrutura atual do repositório e não serve como verificação.",
+            "en": "The backend has a Dockerfile and docker-compose for development, each part has a vercel.json and the frontend build requires REACT_APP_API_URL. A dependency-free Node.js script (scripts/dev.mjs) starts the API and the frontend together and only accepts an explicitly chosen local database. The GitHub Actions CI workflow does not match the current repository structure and does not serve as a check."
+          }
+        },
+        "results": [
+          {
+            "kind": "Delivered",
+            "label": {
+              "pt": "API FastAPI com usuários, login JWT, logout com revogação, recuperação de senha, clientes e catálogo de serviços",
+              "en": "FastAPI API with users, JWT login, logout with revocation, password recovery, clients and a service catalog"
+            }
+          },
+          {
+            "kind": "Delivered",
+            "label": {
+              "pt": "Interface React com site público, cadastro, login, recuperação de senha e telas de gestão na identidade Bela Signature",
+              "en": "React interface with public site, sign-up, login, password recovery and management screens in the Bela Signature identity"
+            }
+          },
+          {
+            "kind": "Delivered",
+            "label": {
+              "pt": "Login, cadastro, sessão, recuperação de senha, clientes e serviços integrados à API",
+              "en": "Login, sign-up, session, password recovery, clients and services connected to the API"
+            }
+          },
+          {
+            "kind": "Measured",
+            "value": "0",
+            "label": {
+              "pt": "Violações do axe-core na página inicial, em seis larguras de 360 a 1440 px",
+              "en": "axe-core violations on the home page, at six widths from 360 to 1440 px"
+            }
+          },
+          {
+            "kind": "Measured",
+            "value": "504 de 504",
+            "label": {
+              "pt": "Testes Jest do frontend aprovados",
+              "en": "Frontend Jest tests passing"
+            }
+          },
+          {
+            "kind": "InValidation",
+            "label": {
+              "pt": "Entrega do e-mail de recuperação de senha, que depende de um servidor SMTP configurado",
+              "en": "Password-recovery email delivery, which depends on a configured SMTP server"
+            }
+          }
+        ],
+        "nextSteps": [
+          {
+            "pt": "Configurar um servidor SMTP e validar a entrega do e-mail de recuperação de senha.",
+            "en": "Configure an SMTP server and validate password-recovery email delivery."
+          },
+          {
+            "pt": "Criar as rotas de agendamento na API e conectar agendamento, agenda, profissionais, estoque, avisos e financeiro.",
+            "en": "Create the appointment routes in the API and connect booking, schedule, professionals, stock, notices and financial report."
+          },
+          {
+            "pt": "Criar migrações Alembic para clientes, serviços e agendamentos.",
+            "en": "Create Alembic migrations for clients, services and appointments."
+          },
+          {
+            "pt": "Validar a acessibilidade com testes manuais (teclado, leitor de tela e zoom de 200%) e em dispositivos móveis reais.",
+            "en": "Validate accessibility with manual tests (keyboard, screen reader and 200% zoom) and on real mobile devices."
+          },
+          {
+            "pt": "Ajustar o workflow de CI à estrutura do repositório.",
+            "en": "Align the CI workflow with the repository structure."
+          }
+        ]
+      }
+    },
+    {
+      "source": {
+        "repositoryId": 1467973605,
+        "fullName": "luciana-pereira/vox-nexo",
+        "htmlUrl": "https://github.com/luciana-pereira/vox-nexo",
+        "defaultBranch": "master",
+        "path": "portfolio.json",
+        "blobSha": "d2492ab4033f0925ef6498e55c31dd0b2be79cd2",
+        "portfolioSchemaVersion": 1
+      },
+      "study": {
+        "id": "voxnexo",
+        "slug": "voxnexo",
+        "title": {
+          "pt": "VoxNexo — Tradutor de Áudio para Desktop",
+          "en": "VoxNexo — Desktop Audio Translator"
+        },
+        "subtitle": {
+          "pt": "Aplicativo Windows que transcreve o áudio em inglês reproduzido pelo computador e mostra a tradução para português, com processamento local.",
+          "en": "Windows application that transcribes English audio played by the computer and shows a Portuguese translation, with local processing."
+        },
+        "category": "ArchitectureEngineering",
+        "badgeLabel": {
+          "pt": "Aplicativo desktop",
+          "en": "Desktop application"
+        },
+        "studyType": "ProofOfConcept",
+        "status": "PocImplemented",
+        "originType": "Personal",
+        "date": "2026-11-23",
+        "estimatedHours": 49,
+        "technologies": [
+          "Python 3.13",
+          "Tkinter",
+          "WASAPI loopback",
+          "SoundCard",
+          "faster-whisper",
+          "CTranslate2",
+          "Argos Translate",
+          "MiniSBD",
+          "ONNX Runtime",
+          "PyAV",
+          "NumPy",
+          "python-docx",
+          "PyInstaller",
+          "Inno Setup",
+          "pytest",
+          "Ruff",
+          "GitHub Actions"
+        ],
+        "highlightNote": {
+          "pt": "Captura só o áudio de reprodução do Windows, sem abrir o microfone, e transcreve e traduz localmente com modelos verificados por SHA-256.",
+          "en": "Captures only Windows playback audio, without opening the microphone, and transcribes and translates locally with SHA-256-verified models."
+        },
+        "docsUrl": "https://github.com/luciana-pereira/vox-nexo/blob/master/ARCHITECTURE.md",
+        "coverVisual": ".portfolio/images/vox-nexo/cover.webp",
+        "thumbnail": ".portfolio/images/vox-nexo/thumbnail.webp",
+        "context": {
+          "pt": "Desenvolvi o VoxNexo para acompanhar aulas, cursos, palestras e vídeos em inglês sem depender das legendas oferecidas pelo conteúdo. O público que tenho em mente são profissionais que estudam ou trabalham com material em inglês e preferem ler em português.\n\nO aplicativo captura o áudio da saída escolhida por WASAPI loopback, transcreve a fala com o Whisper distil-small.en pelo faster-whisper e traduz cada trecho novo para português com o Argos Translate, usando o MiniSBD para segmentar as sentenças. Tudo roda no computador: o aplicativo não abre o microfone, não grava o áudio e não envia áudio nem texto a serviços externos. A sessão pode ser exportada para Word quando o usuário pede.\n\nOs modelos ficam fora do executável. Eles são instalados por um script separado, que baixa ou copia cada arquivo e confere o SHA-256. Antes de cada sessão, o aplicativo verifica os modelos de novo e recusa recursos ausentes ou alterados, com mensagens em português. Depois da instalação, nada é baixado.\n\nValidei a versão atual com a rede bloqueada para o processo, pelo código-fonte e pelo VoxNexo.exe: a verificação dos modelos, a carga do Whisper, a tradução, a abertura da interface e as mensagens de erro funcionaram sem rede. Testei a transcrição e a tradução com fala sintética gravada em arquivo. A captura WASAPI e o uso com áudio real ainda não foram validados na versão atual; usei uma versão anterior, que baixava os modelos na primeira execução, por mais de uma hora com conteúdo real no Windows 11, sem medições formais.\n\nO VoxNexo ainda não funciona em tempo real: os resultados aparecem em pequenos blocos, com atraso perceptível. A transcrição é fixa em inglês e a tradução em inglês para português. O instalador não foi testado, e o executável não é distribuído publicamente enquanto a licença do projeto e as obrigações das licenças embutidas não estiverem resolvidas. As 49 horas são uma estimativa de dedicação.",
+          "en": "I built VoxNexo to follow classes, courses, talks, and videos in English without relying on the subtitles offered by the content. I designed it for professionals who study or work with English material and prefer to read in Portuguese.\n\nThe application captures audio from the selected output through WASAPI loopback, transcribes speech with the Whisper distil-small.en model through faster-whisper, and translates each new segment into Portuguese with Argos Translate, using MiniSBD for sentence segmentation. Everything runs on the computer: the application does not open the microphone, does not record audio, and does not send audio or text to external services. The session can be exported to Word when the user asks for it.\n\nModels are kept outside the executable. A separate script installs them, downloading or copying each file and checking its SHA-256. Before each session, the application verifies the models again and refuses missing or altered resources, with messages in Portuguese. After installation, nothing is downloaded.\n\nI validated the current version with network access blocked for the process, from source and with VoxNexo.exe: model verification, Whisper loading, translation, opening the interface, and the error messages worked without network. I tested transcription and translation with synthetic speech recorded to a file. WASAPI capture and use with real audio have not been validated in the current version yet; I used an earlier version, which downloaded the models on first run, for more than an hour with real content on Windows 11, without formal measurements.\n\nVoxNexo does not run in real time yet: results appear in small blocks, with a noticeable delay. Transcription is fixed to English and translation to English-to-Portuguese. The installer has not been tested, and the executable is not publicly distributed while the project license and the obligations of the bundled licenses are unresolved. The 49 hours are an effort estimate."
+        },
+        "functionalRequirements": [
+          {
+            "pt": "Listar as saídas de áudio do Windows e capturar só a saída escolhida pelo usuário, por WASAPI loopback, sem abrir o microfone.",
+            "en": "List the Windows audio outputs and capture only the output chosen by the user, through WASAPI loopback, without opening the microphone."
+          },
+          {
+            "pt": "Transcrever fala em inglês com o Whisper distil-small.en, carregado de um diretório local verificado por SHA-256.",
+            "en": "Transcribe English speech with Whisper distil-small.en, loaded from a local directory verified by SHA-256."
+          },
+          {
+            "pt": "Traduzir os trechos reconhecidos do inglês para português com o Argos Translate e segmentação de sentenças pelo MiniSBD.",
+            "en": "Translate recognized segments from English into Portuguese with Argos Translate and MiniSBD sentence segmentation."
+          },
+          {
+            "pt": "Evitar a repetição de texto entre janelas de áudio de 3 s com 2 s de sobreposição.",
+            "en": "Avoid repeated text across 3 s audio windows with 2 s of overlap."
+          },
+          {
+            "pt": "Permitir iniciar e parar a sessão e mostrar o estado, o horário relativo, o original e a tradução de cada trecho.",
+            "en": "Allow starting and stopping the session and show the state, relative time, original text, and translation of each segment."
+          },
+          {
+            "pt": "Exportar a sessão para Word somente quando o usuário pedir, no destino escolhido.",
+            "en": "Export the session to Word only when the user asks, to the chosen destination."
+          },
+          {
+            "pt": "Instalar os modelos locais por download HTTPS ou cópia local, conferindo tamanho e SHA-256 de cada arquivo.",
+            "en": "Install the local models by HTTPS download or local copy, checking the size and SHA-256 of each file."
+          },
+          {
+            "pt": "Recusar modelos ausentes, incompletos ou alterados com mensagens em português e oferecer uma autoverificação sem interface (--check-resources).",
+            "en": "Refuse missing, incomplete, or altered models with messages in Portuguese and provide a headless self-check (--check-resources)."
+          }
+        ],
+        "nonFunctionalRequirements": [
+          {
+            "pt": "Executar a transcrição e a tradução localmente, sem enviar áudio ou texto da sessão a serviços externos.",
+            "en": "Run transcription and translation locally, without sending session audio or text to external services."
+          },
+          {
+            "pt": "Não gravar o áudio em arquivo nem abrir o microfone.",
+            "en": "Do not save audio to a file or open the microphone."
+          },
+          {
+            "pt": "Funcionar sem rede depois da instalação dos modelos; o aplicativo não contém código de download.",
+            "en": "Work without network access after the models are installed; the application contains no download code."
+          },
+          {
+            "pt": "Usar uma fila de uma posição para descartar áudio antigo quando o processamento atrasa.",
+            "en": "Use a single-slot queue to discard stale audio when processing falls behind."
+          },
+          {
+            "pt": "Separar interface, captura e inferência em threads para manter a interface responsiva.",
+            "en": "Separate the interface, capture, and inference into threads to keep the interface responsive."
+          },
+          {
+            "pt": "Funcionar no Windows com Python 3.13 a partir do código-fonte. Validado no Windows 11; Windows 10 não testado.",
+            "en": "Run on Windows with Python 3.13 from source. Validated on Windows 11; Windows 10 not tested."
+          },
+          {
+            "pt": "Embutir a fonte da interface para não depender de fontes instaladas.",
+            "en": "Bundle the interface font so the application does not depend on installed fonts."
+          },
+          {
+            "pt": "Executar testes, lint e verificação de formatação em cada push e pull request.",
+            "en": "Run tests, lint, and a formatting check on every push and pull request."
+          }
+        ],
+        "architecture": {
+          "summary": {
+            "pt": "Organizei o aplicativo em três threads: a interface Tkinter, a sessão de tradução (LiveTranslator), que carrega os modelos, transcreve e traduz, e a captura, que lê o loopback pela biblioteca SoundCard. A comunicação é feita por filas. Um módulo separado localiza e verifica os modelos locais por SHA-256, e a instalação dos modelos fica num script que o aplicativo não importa. A exportação .docx é um módulo independente. Detalhes em ARCHITECTURE.md.",
+            "en": "I organized the application into three threads: the Tkinter interface, the translation session (LiveTranslator), which loads the models, transcribes, and translates, and the capture thread, which reads the loopback through the SoundCard library. They communicate through queues. A separate module locates the local models and verifies them by SHA-256, and model installation lives in a script that the application does not import. DOCX export is an independent module. Details in ARCHITECTURE.md."
+          },
+          "diagram": ".portfolio/images/vox-nexo/architecture.webp",
+          "diagramDescription": {
+            "pt": "Fluxo: saída de áudio do Windows → WASAPI loopback → janelas de 3 s numa fila de uma posição → faster-whisper (distil-small.en) → remoção do texto repetido → Argos Translate com MiniSBD → interface Tkinter. Antes da captura, os modelos são verificados na pasta local. A exportação .docx é iniciada pelo usuário. A versão visual da arquitetura está em .portfolio/images/vox-nexo/architecture.webp, e o diagrama Mermaid detalhado está em ARCHITECTURE.md.",
+            "en": "Flow: Windows audio output → WASAPI loopback → 3 s windows in a single-slot queue → faster-whisper (distil-small.en) → repeated-text removal → Argos Translate with MiniSBD → Tkinter interface. Before capture starts, the models are verified in the local folder. DOCX export is started by the user. The visual architecture diagram is in .portfolio/images/vox-nexo/architecture.webp, and the detailed Mermaid diagram is in ARCHITECTURE.md."
+          }
+        },
+        "adrs": [
+          {
+            "id": "ADR-001",
+            "title": {
+              "pt": "Captura exclusiva do áudio de reprodução",
+              "en": "Capture playback audio exclusively"
+            },
+            "context": {
+              "pt": "A aplicação precisa transcrever o áudio reproduzido pelo computador sem capturar conversas pelo microfone.",
+              "en": "The application needs to transcribe audio played by the computer without capturing conversations through the microphone."
+            },
+            "decision": {
+              "pt": "Usar WASAPI loopback pela saída de áudio selecionada e não abrir dispositivos de microfone.",
+              "en": "Use WASAPI loopback from the selected audio output and do not open microphone devices."
+            },
+            "consequences": [
+              {
+                "pt": "A captura fica restrita ao áudio de reprodução do Windows, e a fonte é escolhida pelo usuário. O loopback captura tudo o que a saída reproduz, inclusive sons de outros programas.",
+                "en": "Capture is limited to Windows playback audio, and the user chooses the source. The loopback captures everything the output plays, including sounds from other programs."
+              }
+            ],
+            "evidence": [
+              {
+                "pt": "Código: live_translator.py abre o loopback com get_microphone(include_loopback=True) e recusa a fonte se isloopback for falso.",
+                "en": "Code: live_translator.py opens the loopback with get_microphone(include_loopback=True) and refuses the source if isloopback is false."
+              },
+              {
+                "pt": "ARCHITECTURE.md, seção Decisões de arquitetura.",
+                "en": "ARCHITECTURE.md, Architecture decisions section."
+              }
+            ]
+          },
+          {
+            "id": "ADR-002",
+            "title": {
+              "pt": "Processamento local de transcrição e tradução",
+              "en": "Local transcription and translation"
+            },
+            "context": {
+              "pt": "O áudio e o texto da sessão não devem depender de serviços remotos de inferência.",
+              "en": "Session audio and text should not depend on remote inference services."
+            },
+            "decision": {
+              "pt": "Executar faster-whisper e Argos Translate localmente, com os modelos instalados numa pasta local e verificados por SHA-256 antes de cada sessão, sem nenhum download durante o uso.",
+              "en": "Run faster-whisper and Argos Translate locally, with models installed in a local folder and verified by SHA-256 before each session, with no downloads during use."
+            },
+            "consequences": [
+              {
+                "pt": "Áudio e texto ficam no computador, e não há chave de API. A instalação dos modelos é um passo separado, com rede ou por cópia local.",
+                "en": "Audio and text stay on the computer, and no API key is needed. Model installation is a separate step, with network access or from a local copy."
+              },
+              {
+                "pt": "O Whisper é carregado de um diretório local com local_files_only=True, e o MiniSBD substitui o Stanza na segmentação de sentenças, o que elimina as consultas de rede dessas bibliotecas.",
+                "en": "Whisper is loaded from a local directory with local_files_only=True, and MiniSBD replaces Stanza for sentence segmentation, which removes the network requests of these libraries."
+              },
+              {
+                "pt": "A inferência usa a CPU do computador e ainda não alcança tempo real.",
+                "en": "Inference uses the computer's CPU and does not reach real time yet."
+              }
+            ],
+            "evidence": [
+              {
+                "pt": "Código: live_translator.py (load_whisper_model, get_local_translation) e local_resources.py (manifesto SHA-256 e modo offline). Testes: tests/test_local_resources.py e tests/test_live_translator_local.py.",
+                "en": "Code: live_translator.py (load_whisper_model, get_local_translation) and local_resources.py (SHA-256 manifest and offline mode). Tests: tests/test_local_resources.py and tests/test_live_translator_local.py."
+              },
+              {
+                "pt": "Validado com a rede bloqueada para o processo (AppContainer do Windows), pelo código-fonte e pelo VoxNexo.exe. ARCHITECTURE.md, seção Decisões de arquitetura.",
+                "en": "Validated with network access blocked for the process (Windows AppContainer), from source and with VoxNexo.exe. ARCHITECTURE.md, Architecture decisions section."
+              }
+            ]
+          },
+          {
+            "id": "ADR-003",
+            "title": {
+              "pt": "Fila limitada para áudio recente",
+              "en": "Bounded queue for recent audio"
+            },
+            "context": {
+              "pt": "A inferência pode demorar mais que a captura, acumulando áudio atrasado.",
+              "en": "Inference can take longer than capture, causing audio to accumulate and become stale."
+            },
+            "decision": {
+              "pt": "Limitar a fila a uma janela e descartar a janela antiga quando necessário.",
+              "en": "Limit the queue to one window and discard the older window when necessary."
+            },
+            "consequences": [
+              {
+                "pt": "O processamento prioriza trechos recentes e evita atraso crescente, mas pode descartar áudio quando o computador está sob carga. O descarte ainda não é informado ao usuário.",
+                "en": "Processing prioritizes recent segments and avoids growing delay, but may drop audio when the computer is under load. Drops are not reported to the user yet."
+              }
+            ],
+            "evidence": [
+              {
+                "pt": "Código: live_translator.py usa queue.Queue(maxsize=1) e, com a fila cheia, troca a janela antiga pela nova.",
+                "en": "Code: live_translator.py uses queue.Queue(maxsize=1) and, when the queue is full, replaces the older window with the new one."
+              },
+              {
+                "pt": "ARCHITECTURE.md, seção Decisões de arquitetura.",
+                "en": "ARCHITECTURE.md, Architecture decisions section."
+              }
+            ]
+          },
+          {
+            "id": "ADR-004",
+            "title": {
+              "pt": "Janela deslizante com remoção de repetição",
+              "en": "Sliding window with repeated-text removal"
+            },
+            "context": {
+              "pt": "O modelo recebe trechos finitos de áudio, e uma frase pode ser cortada na fronteira entre trechos. Eu queria preservar a continuidade da fala e reduzir esses cortes.",
+              "en": "The model receives finite audio segments, and a sentence can be cut at a segment boundary. I wanted to preserve speech continuity and reduce those cuts."
+            },
+            "decision": {
+              "pt": "Montar janelas de 3 s com 2 s de sobreposição e remover do texto atual o prefixo que repete o final do texto da janela anterior, comparando palavras sem pontuação e sem diferenciar maiúsculas.",
+              "en": "Build 3 s windows with 2 s of overlap and remove from the current text the prefix that repeats the end of the previous window's text, comparing words without punctuation and case."
+            },
+            "consequences": [
+              {
+                "pt": "A repetição entre janelas é filtrada e coberta por testes unitários. Cada janela reprocessa 2 s de áudio, e o atraso inclui a janela de 3 s mais a inferência.",
+                "en": "Repetition across windows is filtered and covered by unit tests. Each window reprocesses 2 s of audio, and the delay includes the 3 s window plus inference."
+              },
+              {
+                "pt": "A comparação por palavra pode remover uma repetição legítima na fronteira entre janelas.",
+                "en": "Word-based comparison can remove a legitimate repetition at the window boundary."
+              }
+            ],
+            "evidence": [
+              {
+                "pt": "Código: live_translator.py (WINDOW_SECONDS, OVERLAP_SECONDS, remove_repeated_prefix). Testes: tests/test_live_translator.py.",
+                "en": "Code: live_translator.py (WINDOW_SECONDS, OVERLAP_SECONDS, remove_repeated_prefix). Tests: tests/test_live_translator.py."
+              },
+              {
+                "pt": "ARCHITECTURE.md, seção Decisões de arquitetura.",
+                "en": "ARCHITECTURE.md, Architecture decisions section."
+              }
+            ]
+          },
+          {
+            "id": "ADR-005",
+            "title": {
+              "pt": "Idioma fixo inglês para português",
+              "en": "Fixed English-to-Portuguese language pair"
+            },
+            "context": {
+              "pt": "O VoxNexo atende quem acompanha conteúdo em inglês e lê em português. Escolhi o distil-small.en por ser um modelo leve para rodar na CPU.",
+              "en": "VoxNexo serves people who follow English content and read Portuguese. I chose distil-small.en because it is a light model to run on the CPU."
+            },
+            "decision": {
+              "pt": "Fixar a transcrição em inglês com o modelo distil-small.en (compute_type int8) e a tradução em inglês para português com Argos Translate.",
+              "en": "Fix transcription to English with the distil-small.en model (compute_type int8) and translation to English-to-Portuguese with Argos Translate."
+            },
+            "consequences": [
+              {
+                "pt": "Não há suporte a outros idiomas de origem, e trocar o par de idiomas exige mudar o código. O Argos pode produzir português europeu e traduz trechos curtos com menos naturalidade.",
+                "en": "Other source languages are not supported, and changing the language pair requires code changes. Argos may produce European Portuguese and translates short segments less naturally."
+              },
+              {
+                "pt": "A qualidade da transcrição e da tradução ainda não foi medida de forma sistemática.",
+                "en": "Transcription and translation quality have not been measured systematically yet."
+              }
+            ],
+            "evidence": [
+              {
+                "pt": "Código: live_translator.py (language=\"en\", get_translation_from_codes(\"en\", \"pt\")) e local_resources.py (WHISPER_MODEL_NAME).",
+                "en": "Code: live_translator.py (language=\"en\", get_translation_from_codes(\"en\", \"pt\")) and local_resources.py (WHISPER_MODEL_NAME)."
+              },
+              {
+                "pt": "ARCHITECTURE.md, seção Decisões de arquitetura.",
+                "en": "ARCHITECTURE.md, Architecture decisions section."
+              }
+            ]
+          },
+          {
+            "id": "ADR-006",
+            "title": {
+              "pt": "Seleção explícita da saída de áudio",
+              "en": "Explicit audio output selection"
+            },
+            "context": {
+              "pt": "O computador pode ter várias saídas de áudio, e capturar a errada resulta em silêncio ou em áudio indesejado.",
+              "en": "The computer may have several audio outputs, and capturing the wrong one yields silence or unwanted audio."
+            },
+            "decision": {
+              "pt": "Listar as saídas visíveis ao Windows, pré-selecionar a padrão e exigir que o usuário inicie a captura.",
+              "en": "List the outputs visible to Windows, preselect the default one, and require the user to start capture."
+            },
+            "consequences": [
+              {
+                "pt": "A fonte é visível e escolhida pelo usuário. A lista é lida na abertura do aplicativo, então uma saída conectada depois exige reabri-lo, e a seleção fica bloqueada durante a sessão.",
+                "en": "The source is visible and chosen by the user. The list is read when the application opens, so an output connected later requires reopening it, and the selection is locked during a session."
+              }
+            ],
+            "evidence": [
+              {
+                "pt": "Código: app.py (lista de saídas, saída padrão pré-selecionada e botão Iniciar tradução).",
+                "en": "Code: app.py (output list, default output preselected, and Start translation button)."
+              },
+              {
+                "pt": "ARCHITECTURE.md, seção Decisões de arquitetura.",
+                "en": "ARCHITECTURE.md, Architecture decisions section."
+              }
+            ]
+          },
+          {
+            "id": "ADR-007",
+            "title": {
+              "pt": "Executável sem modelos embutidos",
+              "en": "Executable without bundled models"
+            },
+            "context": {
+              "pt": "O aplicativo deve rodar para quem não tem Python instalado, e os modelos somam cerca de 420 MB.",
+              "en": "The application must run for people without Python installed, and the models add up to about 420 MB."
+            },
+            "decision": {
+              "pt": "Gerar um executável com PyInstaller sem os modelos, que são instalados ao lado dele ou na pasta do usuário e verificados por SHA-256. Um instalador Inno Setup por usuário, sem privilégios de administrador, está configurado.",
+              "en": "Build an executable with PyInstaller without the models, which are installed next to it or in the user's folder and verified by SHA-256. A per-user Inno Setup installer, without administrator privileges, is configured."
+            },
+            "consequences": [
+              {
+                "pt": "O executável onefile tem cerca de 411 MB e extrai cerca de 1,2 GB a cada início, o que deixa a partida lenta. O executável não é assinado, o instalador ainda não foi testado e a CI não executa o build.",
+                "en": "The onefile executable is about 411 MB and extracts about 1.2 GB at every start, which makes startup slow. The executable is not signed, the installer has not been tested yet, and CI does not run the build."
+              }
+            ],
+            "evidence": [
+              {
+                "pt": "Configuração: packaging/windows/tradutor_ao_vivo.spec, packaging/windows/installer.iss e scripts/build_windows.bat. O VoxNexo.exe gerado com PyInstaller 6.22.3 passou na autoverificação com a rede bloqueada.",
+                "en": "Configuration: packaging/windows/tradutor_ao_vivo.spec, packaging/windows/installer.iss, and scripts/build_windows.bat. The VoxNexo.exe built with PyInstaller 6.22.3 passed the self-check with the network blocked."
+              },
+              {
+                "pt": "ARCHITECTURE.md, seção Decisões de arquitetura.",
+                "en": "ARCHITECTURE.md, Architecture decisions section."
+              }
+            ]
+          }
+        ],
+        "tradeOffs": [
+          {
+            "decision": {
+              "pt": "Executar a transcrição e a tradução localmente.",
+              "en": "Run transcription and translation locally."
+            },
+            "rationale": {
+              "pt": "Benefícios: Evita enviar áudio ou texto da sessão a serviços remotos e dispensa chave de API para inferência.\nCustos: A inferência consome recursos do computador e os modelos precisam ser instalados na configuração inicial.",
+              "en": "Benefits: Avoids sending session audio or text to remote services and requires no API key for inference.\nCosts: Inference uses the computer's resources, and models must be installed during initial setup."
+            }
+          },
+          {
+            "decision": {
+              "pt": "Manter os modelos fora do executável e verificá-los por SHA-256 a cada sessão.",
+              "en": "Keep models outside the executable and verify them by SHA-256 at every session."
+            },
+            "rationale": {
+              "pt": "Benefícios: Executável menor, recursos conferidos antes do uso e funcionamento sem rede depois da instalação.\nCustos: Exige um passo de instalação separado e cerca de 1 s de verificação no início de cada sessão.",
+              "en": "Benefits: Smaller executable, resources checked before use, and offline operation after installation.\nCosts: Requires a separate installation step and about 1 s of verification at the start of each session."
+            }
+          },
+          {
+            "decision": {
+              "pt": "Manter a fila de áudio limitada a uma janela.",
+              "en": "Keep the audio queue limited to one window."
+            },
+            "rationale": {
+              "pt": "Benefícios: Evita o acúmulo de trechos antigos e prioriza menor atraso.\nCustos: Pode descartar uma janela de áudio se a inferência não acompanhar a captura.",
+              "en": "Benefits: Prevents stale segments from accumulating and prioritizes lower latency.\nCosts: May discard an audio window if inference cannot keep up with capture."
+            }
+          },
+          {
+            "decision": {
+              "pt": "Criar documentos Word somente mediante ação explícita.",
+              "en": "Create Word documents only after an explicit user action."
+            },
+            "rationale": {
+              "pt": "Benefícios: Evita exportações inesperadas e dá ao usuário controle sobre a criação do arquivo.\nCustos: O usuário precisa iniciar a exportação e escolher o destino do documento.",
+              "en": "Benefits: Avoids unexpected exports and gives users control over file creation.\nCosts: Users must initiate the export and choose where to save the document."
+            }
+          },
+          {
+            "decision": {
+              "pt": "Fixar o idioma de origem em inglês com o modelo distil-small.en.",
+              "en": "Fix the source language to English with the distil-small.en model."
+            },
+            "rationale": {
+              "pt": "Benefícios: Não há configuração de idioma a ser feita pelo usuário.\nCustos: Outros idiomas de origem não são reconhecidos, e a tradução é fixa em inglês para português, com possível variante europeia.",
+              "en": "Benefits: The user has no language to configure.\nCosts: Other source languages are not recognized, and translation is fixed to English-to-Portuguese, possibly in a European variant."
+            }
+          },
+          {
+            "decision": {
+              "pt": "Usar janelas de 3 s com 2 s de sobreposição.",
+              "en": "Use 3 s windows with 2 s of overlap."
+            },
+            "rationale": {
+              "pt": "Benefícios: Uma nova janela é processada a cada 1 s de áudio novo, e o texto repetido entre janelas é filtrado.\nCustos: Cada janela reprocessa 2 s de áudio, e o atraso inclui a janela de 3 s mais a inferência.",
+              "en": "Benefits: A new window is processed for every 1 s of new audio, and text repeated across windows is filtered.\nCosts: Each window reprocesses 2 s of audio, and the delay includes the 3 s window plus inference."
+            }
+          }
+        ],
+        "quality": {
+          "tests": {
+            "pt": "Uso pytest com 84 funções de teste (100 casos com parametrização): remoção de texto repetido, exportação Word, verificação dos modelos locais, recusa de recursos ausentes ou alterados, ausência de rede e de código de download nos módulos de execução, instalador de modelos e autoverificação. Testes de integração opcionais usam os modelos reais. Captura, reamostragem, interface e empacotamento ainda não têm teste automatizado. Validei a versão atual com a rede bloqueada pelo código-fonte e pelo executável; a captura WASAPI com áudio real ainda não foi validada nessa versão.",
+            "en": "I use pytest with 84 test functions (100 cases with parametrization): repeated-text removal, Word export, local model verification, refusal of missing or altered resources, no network access and no download code in the runtime modules, the model installer, and the self-check. Optional integration tests use the real models. Capture, resampling, the interface, and packaging have no automated tests yet. I validated the current version with the network blocked, from source and with the executable; WASAPI capture with real audio has not been validated in this version yet."
+          },
+          "security": {
+            "pt": "O aplicativo não abre o microfone, não grava o áudio e não envia áudio nem texto a serviços externos. Não há conta, telemetria nem logs em disco. O código do aplicativo não abre conexões de rede; só o instalador de modelos usa a rede, por HTTPS, e cada modelo é verificado por SHA-256 na instalação e antes de cada sessão. As dependências Python ainda não têm arquivo de lock, e o .docx exportado não é criptografado.",
+            "en": "The application does not open the microphone, does not record audio, and does not send audio or text to external services. There is no account, telemetry, or disk logging. The application code opens no network connections; only the model installer uses the network, over HTTPS, and each model is verified by SHA-256 at installation and before each session. Python dependencies have no lock file yet, and the exported .docx is not encrypted."
+          },
+          "observability": {
+            "pt": "A interface mostra o estado da sessão e os erros ao usuário, e a autoverificação (--check-resources) informa o resultado por código de saída e arquivo. Não há logs persistentes.",
+            "en": "The interface shows the session state and errors to the user, and the self-check (--check-resources) reports its result through an exit code and a file. There are no persistent logs."
+          },
+          "delivery": {
+            "pt": "O GitHub Actions executa pytest e Ruff (lint e formato) no Windows com Python 3.13 a cada push e pull request. O script de build gera o VoxNexo.exe com PyInstaller e o instalador com Inno Setup; a CI não gera esses artefatos. O executável gerado com PyInstaller 6.22.3 tem cerca de 411 MB, não inclui os modelos e passou na autoverificação com a rede bloqueada. O instalador não foi testado, o executável não é assinado e não há distribuição pública.",
+            "en": "GitHub Actions runs pytest and Ruff (lint and format) on Windows with Python 3.13 on every push and pull request. The build script produces VoxNexo.exe with PyInstaller and the installer with Inno Setup; CI does not build these artifacts. The executable built with PyInstaller 6.22.3 is about 411 MB, does not include the models, and passed the self-check with the network blocked. The installer has not been tested, the executable is not signed, and there is no public distribution."
+          }
+        },
+        "results": [
+          {
+            "kind": "Delivered",
+            "label": {
+              "pt": "Aplicativo desktop v1.0.0: captura loopback, transcrição e tradução locais, interface Tkinter e exportação Word.",
+              "en": "Desktop application v1.0.0: loopback capture, local transcription and translation, Tkinter interface, and Word export."
+            }
+          },
+          {
+            "kind": "Delivered",
+            "label": {
+              "pt": "Modelos locais instalados por script e verificados por SHA-256, sem download durante o uso.",
+              "en": "Local models installed by script and verified by SHA-256, with no downloads during use."
+            }
+          },
+          {
+            "kind": "Delivered",
+            "label": {
+              "pt": "Funcionamento sem rede validado com o acesso bloqueado, pelo código-fonte e pelo VoxNexo.exe.",
+              "en": "Offline operation validated with network access blocked, from source and with VoxNexo.exe."
+            }
+          },
+          {
+            "kind": "Delivered",
+            "label": {
+              "pt": "CI no Windows com pytest e Ruff; 84 funções de teste.",
+              "en": "CI on Windows with pytest and Ruff; 84 test functions."
+            }
+          },
+          {
+            "kind": "InValidation",
+            "label": {
+              "pt": "Captura WASAPI e uso com áudio real na versão atual, ainda não validados.",
+              "en": "WASAPI capture and use with real audio in the current version, not validated yet."
+            }
+          },
+          {
+            "kind": "InValidation",
+            "label": {
+              "pt": "Latência e uso de recursos ainda não medidos de forma sistemática; o aplicativo não alcança tempo real.",
+              "en": "Latency and resource usage not measured systematically yet; the application does not reach real time."
+            }
+          },
+          {
+            "kind": "InValidation",
+            "label": {
+              "pt": "Instalador, Windows 10 e distribuição pública do executável, ainda pendentes.",
+              "en": "Installer, Windows 10, and public distribution of the executable, still pending."
+            }
+          }
+        ],
+        "learnings": [
+          {
+            "pt": "Separar captura, inferência e interface em threads e filas ajuda a manter a aplicação responsiva.",
+            "en": "Separating capture, inference, and the interface across threads and queues helps keep the application responsive."
+          },
+          {
+            "pt": "Uma fila limitada é uma escolha importante em processamento contínuo quando priorizar dados recentes é mais útil que acumular atraso.",
+            "en": "A bounded queue is important in continuous processing when prioritizing recent data is more useful than accumulating delay."
+          },
+          {
+            "pt": "Funcionar sem rede exige mais do que rodar modelos localmente: as bibliotecas também consultam a rede, e só carregar recursos verificados de uma pasta local torna o comportamento previsível.",
+            "en": "Working offline takes more than running models locally: libraries also query the network, and only loading verified resources from a local folder makes the behavior predictable."
+          },
+          {
+            "pt": "Empacotar modelos de IA em Python traz custos de tamanho, tempo de partida e licenciamento que precisam ser avaliados desde o início.",
+            "en": "Packaging Python AI models brings size, startup time, and licensing costs that need to be evaluated from the start."
+          }
+        ],
+        "nextSteps": [
+          {
+            "pt": "Validar a captura WASAPI com conteúdo real na versão atual, inclusive sem rede, e registrar roteiro e resultados.",
+            "en": "Validate WASAPI capture with real content in the current version, including offline, and record the script and results."
+          },
+          {
+            "pt": "Gerar e testar o instalador e definir como entregar os modelos junto com o aplicativo.",
+            "en": "Build and test the installer and define how to deliver the models with the application."
+          },
+          {
+            "pt": "Avaliar um build onedir para reduzir o tempo de partida do executável.",
+            "en": "Evaluate a onedir build to reduce the executable's startup time."
+          },
+          {
+            "pt": "Definir a licença do projeto e cumprir as obrigações das licenças embutidas no executável antes de qualquer distribuição pública.",
+            "en": "Define the project license and meet the obligations of the licenses bundled in the executable before any public distribution."
+          },
+          {
+            "pt": "Adicionar testes automatizados de captura, reamostragem e ciclo de vida do LiveTranslator.",
+            "en": "Add automated tests for capture, resampling, and the LiveTranslator lifecycle."
+          },
+          {
+            "pt": "Medir latência, uso de recursos e taxa de descarte em diferentes computadores.",
+            "en": "Measure latency, resource usage, and drop rate on different computers."
+          },
+          {
+            "pt": "Validar o Windows 10 ou ajustar os requisitos.",
+            "en": "Validate Windows 10 or adjust the requirements."
+          },
+          {
+            "pt": "Avisar o usuário quando janelas de áudio forem descartadas.",
+            "en": "Notify the user when audio windows are dropped."
+          },
+          {
+            "pt": "Suportar idiomas de origem além do inglês.",
+            "en": "Support source languages beyond English."
+          }
+        ]
+      }
+    }
+  ]
+}
